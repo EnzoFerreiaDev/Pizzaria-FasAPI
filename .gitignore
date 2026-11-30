@@ -1,0 +1,29 @@
+
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Banco de dados local
+*.db
+*.sqlite3
+
+# Ferramentas
+.vscode/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
